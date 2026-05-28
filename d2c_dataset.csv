@@ -1,0 +1,1001 @@
+order_id,customer_id,order_value,product_category,payment_method,delivery_days,return_status,marketing_channel,customer_rating
+1,1102,1215,Fashion,COD,8,Not Returned,Email,3.3
+2,1435,2024,Electronics,COD,9,Returned,Organic,4
+3,1860,4669,Beauty,Card,3,Returned,Instagram Ads,3
+4,1270,3336,Beauty,UPI,3,Not Returned,Email,4.7
+5,1106,2393,Electronics,COD,2,Returned,Email,2.8
+6,1071,423,Home,COD,8,Returned,Email,2.5
+7,1700,4358,Electronics,UPI,1,Not Returned,Email,3.8
+8,1020,4125,Beauty,COD,8,Not Returned,Instagram Ads,4
+9,1614,4984,Electronics,UPI,7,Not Returned,Email,3.9
+10,1121,4200,Home,UPI,7,Returned,Google Ads,2.6
+11,1466,1833,Electronics,UPI,3,Not Returned,Instagram Ads,3.3
+12,1214,2352,Home,Card,1,Returned,Google Ads,3.7
+13,1330,710,Home,Card,4,Not Returned,Email,3
+14,1458,584,Electronics,Card,9,Not Returned,Organic,4.7
+15,1087,604,Electronics,UPI,5,Not Returned,Google Ads,2.7
+16,1372,4813,Fashion,UPI,1,Not Returned,Email,3.7
+17,1099,4771,Beauty,Card,5,Returned,Google Ads,4.2
+18,1871,2200,Home,COD,8,Not Returned,Email,3.2
+19,1663,2956,Fashion,UPI,8,Not Returned,Email,4.1
+20,1130,1868,Electronics,COD,5,Not Returned,Email,4.6
+21,1661,1660,Beauty,COD,9,Returned,Organic,3
+22,1308,3836,Fashion,UPI,1,Not Returned,Google Ads,4.8
+23,1769,2924,Home,UPI,4,Not Returned,Instagram Ads,3.9
+24,1343,4378,Fashion,COD,3,Not Returned,Instagram Ads,3.2
+25,1491,2248,Home,COD,2,Not Returned,Instagram Ads,3.6
+26,1413,4346,Electronics,Card,8,Not Returned,Instagram Ads,3.3
+27,1805,4980,Beauty,Card,7,Not Returned,Email,4.3
+28,1385,916,Beauty,UPI,9,Not Returned,Google Ads,4.5
+29,1191,4744,Beauty,Card,2,Not Returned,Google Ads,4.6
+30,1955,4783,Electronics,Card,4,Not Returned,Organic,5
+31,1276,2023,Home,Card,6,Not Returned,Google Ads,4.5
+32,1160,2281,Electronics,Card,3,Not Returned,Google Ads,4
+33,1459,3619,Beauty,COD,8,Not Returned,Google Ads,3.3
+34,1313,1774,Electronics,UPI,3,Not Returned,Organic,3.9
+35,1021,449,Electronics,Card,2,Not Returned,Instagram Ads,2.6
+36,1252,873,Electronics,COD,3,Not Returned,Google Ads,4.4
+37,1747,4733,Home,COD,6,Not Returned,Organic,3.6
+38,1856,2365,Fashion,COD,2,Not Returned,Organic,2.6
+39,1560,970,Fashion,Card,8,Not Returned,Email,2.7
+40,1474,4162,Electronics,Card,1,Returned,Organic,3.5
+41,1058,4563,Fashion,UPI,7,Not Returned,Instagram Ads,4
+42,1510,2184,Fashion,Card,2,Not Returned,Google Ads,3.7
+43,1681,1277,Electronics,Card,6,Returned,Organic,4
+44,1475,435,Electronics,COD,2,Not Returned,Instagram Ads,3.7
+45,1699,588,Beauty,UPI,2,Not Returned,Organic,4.2
+46,1975,3237,Fashion,Card,8,Returned,Organic,3
+47,1782,2048,Home,Card,2,Not Returned,Organic,2.8
+48,1189,4919,Electronics,COD,7,Not Returned,Organic,4
+49,1957,3014,Beauty,COD,3,Not Returned,Organic,3.7
+50,1686,3574,Home,Card,8,Not Returned,Instagram Ads,2.6
+51,1957,3478,Fashion,UPI,7,Not Returned,Google Ads,3.5
+52,1562,1452,Beauty,UPI,8,Returned,Google Ads,2.8
+53,1875,4181,Electronics,COD,7,Not Returned,Google Ads,3.8
+54,1566,4873,Home,COD,6,Not Returned,Google Ads,3.5
+55,1243,2322,Electronics,Card,7,Not Returned,Instagram Ads,4
+56,1831,4730,Fashion,COD,5,Returned,Email,4.5
+57,1504,2350,Home,Card,7,Not Returned,Email,3.2
+58,1130,1529,Fashion,UPI,1,Returned,Instagram Ads,4.9
+59,1484,1558,Fashion,UPI,1,Returned,Instagram Ads,3.8
+60,1818,2682,Beauty,Card,9,Not Returned,Organic,4
+61,1646,4742,Electronics,COD,5,Not Returned,Organic,4.2
+62,1020,2217,Home,UPI,5,Not Returned,Organic,4.2
+63,1840,1531,Fashion,COD,3,Not Returned,Google Ads,3.8
+64,1166,4544,Fashion,UPI,5,Not Returned,Organic,3.6
+65,1273,4461,Home,Card,3,Not Returned,Email,2.6
+66,1387,1558,Fashion,Card,9,Not Returned,Google Ads,2.6
+67,1600,4837,Beauty,Card,9,Not Returned,Organic,3.4
+68,1315,3377,Beauty,UPI,6,Not Returned,Google Ads,3.3
+69,1013,2328,Beauty,COD,1,Not Returned,Email,3.5
+70,1241,2380,Beauty,COD,7,Returned,Organic,2.8
+71,1776,337,Fashion,COD,7,Not Returned,Email,4.3
+72,1345,3672,Home,UPI,4,Returned,Email,4.6
+73,1564,3032,Home,UPI,8,Not Returned,Email,4.8
+74,1897,3779,Home,UPI,6,Not Returned,Organic,3.7
+75,1339,3231,Home,UPI,4,Returned,Instagram Ads,4.3
+76,1091,4364,Electronics,UPI,4,Not Returned,Organic,4.6
+77,1366,2793,Home,COD,2,Not Returned,Email,3.5
+78,1955,4500,Electronics,UPI,2,Not Returned,Organic,3.3
+79,1454,4018,Electronics,UPI,4,Not Returned,Email,4.8
+80,1427,4338,Beauty,COD,5,Not Returned,Instagram Ads,3.8
+81,1508,4023,Electronics,UPI,8,Not Returned,Google Ads,3.7
+82,1775,4242,Fashion,COD,6,Not Returned,Instagram Ads,2.9
+83,1942,2106,Electronics,COD,4,Not Returned,Instagram Ads,2.8
+84,1034,960,Beauty,Card,7,Not Returned,Google Ads,4.6
+85,1205,3645,Electronics,Card,8,Not Returned,Organic,4
+86,1080,1099,Fashion,Card,2,Not Returned,Google Ads,3.3
+87,1931,4655,Fashion,Card,7,Not Returned,Organic,3
+88,1561,3147,Fashion,UPI,2,Returned,Organic,3.9
+89,1871,1919,Beauty,Card,2,Not Returned,Email,4
+90,1387,480,Beauty,COD,8,Not Returned,Email,3
+91,1001,3466,Home,UPI,2,Not Returned,Google Ads,4.6
+92,1389,2087,Beauty,Card,9,Not Returned,Instagram Ads,2.7
+93,1565,3466,Fashion,COD,1,Not Returned,Google Ads,3.4
+94,1105,866,Fashion,UPI,9,Not Returned,Organic,4.2
+95,1771,4388,Beauty,UPI,1,Not Returned,Email,3.2
+96,1821,871,Electronics,Card,2,Returned,Google Ads,4.6
+97,1476,2169,Beauty,UPI,6,Not Returned,Google Ads,4.3
+98,1702,4356,Beauty,COD,6,Not Returned,Email,4.5
+99,1401,3322,Fashion,UPI,1,Not Returned,Email,2.8
+100,1729,4899,Home,COD,7,Not Returned,Email,2.9
+101,1555,4977,Fashion,UPI,8,Not Returned,Organic,3.2
+102,1161,4100,Home,Card,2,Not Returned,Email,3.8
+103,1201,723,Fashion,COD,8,Not Returned,Instagram Ads,4.4
+104,1957,2593,Beauty,UPI,9,Not Returned,Google Ads,4.6
+105,1995,3317,Fashion,UPI,6,Not Returned,Email,4.3
+106,1269,2793,Fashion,UPI,5,Returned,Email,4.8
+107,1862,2168,Fashion,COD,9,Not Returned,Organic,4.3
+108,1815,1953,Beauty,COD,9,Returned,Organic,3.3
+109,1270,2496,Beauty,COD,1,Not Returned,Google Ads,3.2
+110,1455,2461,Beauty,Card,3,Returned,Instagram Ads,4.2
+111,1461,2486,Beauty,Card,9,Not Returned,Google Ads,3
+112,1726,4402,Home,COD,2,Not Returned,Email,2.7
+113,1251,3078,Home,UPI,4,Not Returned,Instagram Ads,3.8
+114,1701,4343,Electronics,Card,4,Returned,Instagram Ads,4.6
+115,1295,3844,Beauty,COD,2,Returned,Instagram Ads,2.8
+116,1724,4632,Home,UPI,3,Returned,Instagram Ads,4.5
+117,1719,2255,Fashion,Card,3,Returned,Google Ads,4.5
+118,1748,4920,Beauty,UPI,1,Not Returned,Organic,3.7
+119,1337,1476,Electronics,UPI,6,Not Returned,Organic,2.6
+120,1878,2966,Electronics,UPI,8,Not Returned,Email,2.9
+121,1052,502,Electronics,UPI,3,Returned,Organic,4.3
+122,1791,838,Fashion,Card,5,Not Returned,Organic,4.3
+123,1921,255,Home,Card,1,Not Returned,Organic,4.7
+124,1216,725,Fashion,Card,7,Not Returned,Organic,4
+125,1763,4769,Beauty,COD,1,Not Returned,Email,2.8
+126,1187,4323,Electronics,Card,9,Not Returned,Google Ads,2.8
+127,1379,2325,Fashion,UPI,8,Returned,Instagram Ads,4.3
+128,1492,3487,Fashion,Card,7,Not Returned,Organic,3
+129,1040,564,Home,UPI,7,Not Returned,Google Ads,3.3
+130,1156,4821,Home,COD,5,Returned,Organic,3.7
+131,1014,1846,Electronics,UPI,5,Not Returned,Organic,2.6
+132,1812,1118,Fashion,UPI,5,Not Returned,Instagram Ads,3.1
+133,1064,2997,Fashion,UPI,1,Returned,Instagram Ads,3.5
+134,1856,1731,Home,COD,8,Not Returned,Instagram Ads,3.2
+135,1838,3545,Fashion,Card,1,Not Returned,Organic,2.8
+136,1520,2106,Fashion,Card,4,Not Returned,Organic,4.3
+137,1343,3286,Fashion,COD,9,Returned,Organic,4.5
+138,1128,4780,Home,UPI,9,Not Returned,Instagram Ads,3.1
+139,1647,2275,Electronics,Card,5,Not Returned,Email,4.4
+140,1471,913,Beauty,COD,4,Not Returned,Google Ads,3.5
+141,1062,1262,Electronics,Card,3,Not Returned,Email,3.8
+142,1138,2176,Beauty,COD,3,Returned,Organic,4.6
+143,1498,1496,Fashion,UPI,5,Returned,Organic,4.4
+144,1592,325,Electronics,Card,1,Not Returned,Email,4.5
+145,1391,4832,Beauty,COD,5,Not Returned,Organic,2.8
+146,1674,3796,Home,Card,6,Not Returned,Google Ads,2.7
+147,1418,3483,Home,Card,7,Not Returned,Organic,4.7
+148,1288,1803,Electronics,Card,9,Not Returned,Google Ads,3.5
+149,1378,266,Electronics,Card,3,Not Returned,Email,3.2
+150,1772,432,Fashion,COD,2,Not Returned,Email,4.3
+151,1489,2356,Electronics,UPI,3,Returned,Organic,4.6
+152,1230,1369,Fashion,COD,9,Not Returned,Google Ads,4.7
+153,1040,2358,Fashion,COD,7,Not Returned,Organic,3.3
+154,1027,4406,Home,COD,9,Not Returned,Instagram Ads,4.6
+155,1134,1693,Home,UPI,2,Not Returned,Instagram Ads,2.6
+156,1200,4918,Beauty,Card,5,Returned,Instagram Ads,2.6
+157,1839,4207,Home,Card,4,Returned,Instagram Ads,4.1
+158,1779,2672,Home,Card,2,Returned,Organic,2.7
+159,1929,2860,Electronics,UPI,9,Not Returned,Instagram Ads,3.3
+160,1032,2939,Home,Card,9,Not Returned,Google Ads,4.2
+161,1047,1961,Beauty,UPI,6,Not Returned,Email,3.3
+162,1502,3714,Electronics,Card,6,Returned,Email,2.9
+163,1406,2175,Beauty,Card,8,Not Returned,Instagram Ads,3.2
+164,1573,2562,Home,COD,6,Not Returned,Instagram Ads,3.6
+165,1727,1076,Beauty,UPI,1,Not Returned,Instagram Ads,3.7
+166,1804,4012,Electronics,COD,4,Not Returned,Organic,4.5
+167,1098,3648,Fashion,COD,7,Not Returned,Email,4.4
+168,1683,1512,Beauty,COD,2,Not Returned,Instagram Ads,3.6
+169,1871,1660,Beauty,UPI,9,Returned,Google Ads,4.6
+170,1725,2909,Electronics,UPI,8,Not Returned,Instagram Ads,2.8
+171,1986,2524,Electronics,Card,8,Returned,Email,3.1
+172,1546,1933,Beauty,COD,7,Not Returned,Instagram Ads,4.6
+173,1960,1805,Home,Card,4,Not Returned,Email,3.4
+174,1738,2763,Beauty,COD,2,Not Returned,Instagram Ads,5
+175,1612,3621,Electronics,UPI,3,Not Returned,Google Ads,3.7
+176,1942,3717,Fashion,UPI,6,Not Returned,Instagram Ads,4.5
+177,1461,2597,Fashion,UPI,5,Not Returned,Google Ads,3.5
+178,1642,3935,Home,COD,8,Not Returned,Google Ads,3.6
+179,1768,3070,Beauty,UPI,6,Not Returned,Instagram Ads,3.5
+180,1004,1360,Fashion,COD,6,Not Returned,Google Ads,4.3
+181,1217,442,Beauty,Card,1,Not Returned,Organic,3.9
+182,1502,2790,Electronics,COD,4,Not Returned,Instagram Ads,4.9
+183,1766,1263,Fashion,Card,5,Not Returned,Instagram Ads,3.1
+184,1397,4524,Home,COD,3,Not Returned,Google Ads,2.8
+185,1870,2795,Electronics,Card,9,Not Returned,Google Ads,3.5
+186,1794,1119,Home,UPI,1,Not Returned,Instagram Ads,4
+187,1392,205,Electronics,Card,6,Returned,Organic,4.7
+188,1206,667,Fashion,UPI,6,Not Returned,Google Ads,3.4
+189,1014,4370,Home,UPI,5,Returned,Google Ads,4.1
+190,1857,203,Home,Card,5,Not Returned,Email,3.4
+191,1553,845,Electronics,COD,5,Not Returned,Organic,4
+192,1891,317,Home,COD,6,Not Returned,Organic,4.7
+193,1460,3128,Electronics,COD,8,Not Returned,Instagram Ads,3.1
+194,1690,2751,Electronics,COD,2,Not Returned,Organic,3.5
+195,1574,4489,Electronics,COD,6,Not Returned,Instagram Ads,5
+196,1863,1046,Electronics,UPI,1,Not Returned,Email,4.7
+197,1742,2962,Fashion,COD,4,Not Returned,Organic,3.9
+198,1240,1341,Electronics,UPI,3,Not Returned,Google Ads,3.8
+199,1563,2010,Beauty,UPI,9,Not Returned,Email,3.2
+200,1095,923,Home,UPI,3,Not Returned,Instagram Ads,3.8
+201,1899,424,Beauty,Card,6,Not Returned,Email,4.6
+202,1733,4827,Fashion,Card,1,Not Returned,Instagram Ads,4.2
+203,1484,4408,Beauty,UPI,6,Not Returned,Email,3.2
+204,1406,4854,Home,Card,4,Not Returned,Instagram Ads,3
+205,1230,2248,Beauty,COD,8,Not Returned,Organic,3.2
+206,1748,4949,Fashion,COD,9,Not Returned,Google Ads,2.9
+207,1654,4615,Electronics,UPI,4,Returned,Instagram Ads,2.7
+208,1170,1773,Beauty,COD,6,Not Returned,Email,3.5
+209,1540,2028,Fashion,UPI,1,Not Returned,Instagram Ads,2.8
+210,1035,2117,Fashion,UPI,4,Not Returned,Instagram Ads,2.9
+211,1524,4434,Home,COD,7,Not Returned,Instagram Ads,3.9
+212,1159,2226,Home,Card,1,Not Returned,Email,2.9
+213,1838,3944,Beauty,COD,8,Not Returned,Google Ads,2.7
+214,1698,1101,Electronics,COD,6,Not Returned,Organic,3.3
+215,1242,4985,Fashion,UPI,5,Returned,Google Ads,3.1
+216,1085,2239,Beauty,UPI,9,Not Returned,Instagram Ads,3.8
+217,1795,209,Fashion,UPI,2,Not Returned,Email,2.8
+218,1577,460,Fashion,UPI,5,Not Returned,Google Ads,4.4
+219,1681,1873,Electronics,Card,6,Not Returned,Instagram Ads,4.8
+220,1556,2419,Electronics,Card,7,Returned,Organic,4.4
+221,1573,2260,Beauty,Card,5,Not Returned,Organic,3.8
+222,1952,3913,Electronics,UPI,9,Not Returned,Organic,4.7
+223,1645,1819,Electronics,UPI,1,Not Returned,Instagram Ads,4.2
+224,1795,520,Beauty,UPI,7,Not Returned,Email,2.5
+225,1027,1542,Electronics,Card,7,Not Returned,Google Ads,3.5
+226,1619,2576,Home,UPI,4,Not Returned,Organic,4.6
+227,1555,3032,Fashion,COD,9,Not Returned,Instagram Ads,3.4
+228,1339,3024,Fashion,COD,5,Not Returned,Instagram Ads,2.6
+229,1797,2194,Fashion,UPI,4,Returned,Google Ads,4.4
+230,1957,3158,Fashion,COD,7,Not Returned,Organic,4.5
+231,1330,2238,Beauty,COD,4,Not Returned,Instagram Ads,2.9
+232,1639,3690,Fashion,Card,3,Not Returned,Google Ads,3.8
+233,1505,3877,Fashion,UPI,9,Not Returned,Email,3
+234,1347,1318,Fashion,UPI,8,Not Returned,Email,4.3
+235,1472,1804,Fashion,Card,1,Not Returned,Email,3.2
+236,1230,4227,Home,COD,7,Not Returned,Organic,3.3
+237,1189,435,Fashion,COD,9,Not Returned,Google Ads,4.6
+238,1224,2169,Home,UPI,8,Not Returned,Google Ads,3.7
+239,1384,4629,Beauty,COD,8,Not Returned,Instagram Ads,4.2
+240,1376,2108,Electronics,Card,6,Not Returned,Instagram Ads,3.5
+241,1282,575,Fashion,Card,4,Not Returned,Instagram Ads,3.2
+242,1957,3730,Electronics,UPI,8,Returned,Google Ads,4.1
+243,1632,2835,Electronics,Card,3,Not Returned,Instagram Ads,2.9
+244,1627,1770,Beauty,Card,9,Not Returned,Google Ads,3.4
+245,1972,2760,Electronics,UPI,2,Not Returned,Google Ads,3
+246,1744,3591,Home,Card,2,Not Returned,Email,4.2
+247,1258,3165,Electronics,Card,7,Not Returned,Instagram Ads,4.9
+248,1358,3843,Electronics,Card,4,Returned,Email,5
+249,1709,4050,Electronics,COD,8,Not Returned,Organic,3.6
+250,1455,1072,Fashion,UPI,9,Not Returned,Organic,3.1
+251,1410,1452,Fashion,UPI,7,Not Returned,Organic,3.6
+252,1648,1514,Home,UPI,5,Not Returned,Google Ads,4.6
+253,1317,3098,Home,COD,8,Not Returned,Google Ads,3
+254,1676,277,Fashion,COD,4,Not Returned,Google Ads,4.9
+255,1224,2821,Home,UPI,2,Not Returned,Instagram Ads,3.4
+256,1818,4427,Fashion,COD,6,Not Returned,Email,5
+257,1233,800,Beauty,UPI,9,Not Returned,Google Ads,4.6
+258,1683,1265,Electronics,COD,1,Not Returned,Email,4.5
+259,1663,2336,Electronics,Card,7,Not Returned,Email,3.3
+260,1974,2649,Home,Card,9,Not Returned,Email,2.5
+261,1826,2543,Fashion,UPI,9,Returned,Instagram Ads,3.5
+262,1373,2063,Fashion,COD,3,Not Returned,Instagram Ads,3.3
+263,1671,1518,Home,COD,5,Not Returned,Organic,2.6
+264,1607,4911,Fashion,Card,8,Not Returned,Organic,3.8
+265,1471,3797,Beauty,Card,8,Returned,Email,3.5
+266,1232,3962,Electronics,COD,4,Returned,Organic,4.1
+267,1691,4870,Home,COD,1,Not Returned,Email,4.1
+268,1112,2390,Home,COD,1,Not Returned,Instagram Ads,2.8
+269,1829,1192,Fashion,COD,4,Not Returned,Instagram Ads,4.9
+270,1496,2912,Home,COD,6,Not Returned,Instagram Ads,3
+271,1441,2392,Beauty,COD,8,Not Returned,Google Ads,3.6
+272,1563,1448,Fashion,UPI,6,Not Returned,Email,3.7
+273,1267,3254,Fashion,COD,9,Not Returned,Instagram Ads,4.5
+274,1509,4798,Fashion,Card,9,Not Returned,Email,2.7
+275,1806,4233,Fashion,UPI,2,Not Returned,Organic,3.6
+276,1385,2197,Beauty,COD,1,Not Returned,Organic,4.1
+277,1386,3887,Fashion,Card,2,Not Returned,Instagram Ads,3
+278,1112,2351,Home,UPI,5,Returned,Email,4.1
+279,1612,4218,Beauty,Card,4,Not Returned,Instagram Ads,4.8
+280,1624,3310,Electronics,COD,4,Not Returned,Organic,5
+281,1951,2170,Electronics,COD,9,Not Returned,Instagram Ads,2.6
+282,1080,397,Home,COD,8,Not Returned,Email,3.1
+283,1698,2826,Home,COD,6,Not Returned,Organic,3.3
+284,1112,1402,Beauty,UPI,1,Returned,Google Ads,3.5
+285,1001,2235,Electronics,UPI,2,Not Returned,Organic,3.1
+286,1641,677,Electronics,Card,6,Not Returned,Google Ads,3
+287,1219,1454,Electronics,COD,2,Not Returned,Instagram Ads,4.9
+288,1565,1122,Electronics,Card,5,Returned,Instagram Ads,4.8
+289,1854,619,Electronics,UPI,5,Not Returned,Email,2.6
+290,1996,2404,Fashion,COD,6,Not Returned,Google Ads,3.3
+291,1735,2797,Home,COD,6,Not Returned,Instagram Ads,3.5
+292,1224,1320,Fashion,UPI,6,Not Returned,Google Ads,3.1
+293,1384,3268,Electronics,UPI,2,Not Returned,Instagram Ads,4.1
+294,1402,1150,Beauty,UPI,3,Not Returned,Organic,4.1
+295,1637,2536,Beauty,UPI,6,Not Returned,Instagram Ads,4.6
+296,1129,2443,Electronics,UPI,8,Not Returned,Email,4.4
+297,1052,2845,Electronics,COD,1,Not Returned,Organic,3.9
+298,1683,2057,Beauty,UPI,1,Not Returned,Email,4.1
+299,1729,4812,Fashion,COD,2,Not Returned,Organic,3.2
+300,1671,2065,Fashion,COD,6,Not Returned,Google Ads,4
+301,1709,3112,Electronics,UPI,9,Not Returned,Email,3.7
+302,1415,3053,Fashion,UPI,4,Not Returned,Instagram Ads,2.8
+303,1246,3428,Beauty,COD,3,Returned,Google Ads,3.1
+304,1835,3919,Fashion,UPI,8,Not Returned,Instagram Ads,3.2
+305,1438,3428,Electronics,UPI,9,Not Returned,Organic,4.8
+306,1202,2571,Beauty,UPI,5,Returned,Organic,3.1
+307,1183,3091,Fashion,Card,9,Not Returned,Instagram Ads,3.2
+308,1122,3956,Home,COD,2,Not Returned,Instagram Ads,3.4
+309,1400,4425,Beauty,Card,3,Not Returned,Google Ads,4.2
+310,1766,294,Beauty,UPI,7,Not Returned,Instagram Ads,2.8
+311,1293,2874,Home,Card,7,Not Returned,Email,4.9
+312,1279,2155,Home,UPI,6,Returned,Email,4.7
+313,1836,993,Beauty,Card,6,Returned,Instagram Ads,3.9
+314,1883,2034,Home,UPI,2,Not Returned,Email,4.2
+315,1609,2316,Electronics,Card,6,Not Returned,Instagram Ads,2.5
+316,1197,4306,Electronics,Card,4,Not Returned,Google Ads,3.3
+317,1981,3525,Electronics,Card,3,Not Returned,Email,4.5
+318,1906,3119,Beauty,COD,2,Not Returned,Email,2.7
+319,1510,2797,Home,Card,1,Not Returned,Instagram Ads,3.2
+320,1751,3405,Home,COD,5,Returned,Email,4
+321,1143,1014,Fashion,UPI,2,Returned,Organic,3.1
+322,1608,545,Fashion,Card,2,Returned,Google Ads,4.8
+323,1200,2549,Home,UPI,7,Not Returned,Google Ads,2.8
+324,1123,562,Home,UPI,8,Not Returned,Email,4.5
+325,1186,2643,Home,Card,8,Not Returned,Email,3.8
+326,1325,2465,Beauty,COD,4,Returned,Organic,4.4
+327,1463,2388,Home,Card,1,Not Returned,Organic,3.3
+328,1348,3205,Fashion,UPI,7,Returned,Email,3.8
+329,1770,3481,Beauty,UPI,1,Not Returned,Email,4.6
+330,1659,1184,Home,Card,4,Not Returned,Organic,3.7
+331,1763,1839,Fashion,COD,8,Not Returned,Instagram Ads,3.4
+332,1954,1027,Beauty,COD,2,Not Returned,Organic,3.8
+333,1931,2930,Home,UPI,6,Not Returned,Instagram Ads,4.3
+334,1402,3731,Home,UPI,6,Not Returned,Google Ads,3.6
+335,1345,4651,Home,COD,9,Not Returned,Google Ads,4.8
+336,1962,3135,Beauty,Card,5,Not Returned,Organic,3.2
+337,1510,4076,Fashion,UPI,4,Not Returned,Instagram Ads,3.7
+338,1146,326,Fashion,COD,5,Not Returned,Organic,4.4
+339,1147,3377,Electronics,UPI,5,Not Returned,Organic,4.2
+340,1863,3256,Home,Card,8,Returned,Instagram Ads,4.7
+341,1710,803,Electronics,COD,8,Not Returned,Organic,5
+342,1819,3649,Electronics,UPI,2,Not Returned,Google Ads,3.6
+343,1488,4346,Fashion,Card,7,Not Returned,Email,2.8
+344,1928,3733,Beauty,UPI,8,Not Returned,Email,2.6
+345,1935,3567,Beauty,Card,6,Not Returned,Organic,4.3
+346,1639,3568,Fashion,Card,5,Not Returned,Instagram Ads,4.7
+347,1550,3997,Beauty,COD,9,Returned,Instagram Ads,3.1
+348,1337,1992,Electronics,Card,3,Not Returned,Google Ads,2.9
+349,1871,3061,Home,UPI,4,Returned,Instagram Ads,2.7
+350,1640,3676,Fashion,Card,9,Not Returned,Instagram Ads,4.6
+351,1778,3617,Home,Card,6,Not Returned,Google Ads,3.3
+352,1987,1845,Beauty,COD,8,Returned,Organic,3.5
+353,1952,1405,Home,Card,7,Not Returned,Email,3.8
+354,1472,3230,Beauty,Card,2,Not Returned,Google Ads,4.6
+355,1945,3072,Beauty,UPI,3,Not Returned,Organic,4.1
+356,1150,3272,Electronics,COD,1,Not Returned,Google Ads,4
+357,1414,2054,Beauty,COD,9,Not Returned,Organic,2.9
+358,1989,4221,Electronics,COD,7,Returned,Google Ads,3.8
+359,1297,4862,Electronics,Card,1,Not Returned,Organic,4.3
+360,1610,2908,Electronics,COD,3,Returned,Google Ads,4.9
+361,1262,3702,Fashion,Card,4,Not Returned,Organic,3
+362,1763,1532,Fashion,Card,4,Returned,Google Ads,2.5
+363,1143,401,Beauty,UPI,5,Not Returned,Email,2.7
+364,1345,3707,Electronics,UPI,3,Not Returned,Email,3.4
+365,1623,4412,Fashion,UPI,3,Not Returned,Instagram Ads,4.6
+366,1571,774,Electronics,UPI,1,Not Returned,Organic,2.5
+367,1880,736,Home,UPI,7,Not Returned,Google Ads,3.6
+368,1001,1825,Home,Card,1,Not Returned,Organic,3.3
+369,1896,2322,Home,Card,2,Returned,Email,2.6
+370,1303,585,Beauty,COD,4,Not Returned,Organic,3.6
+371,1253,3481,Electronics,Card,4,Not Returned,Google Ads,3.1
+372,1651,674,Home,Card,5,Returned,Organic,3.4
+373,1452,617,Fashion,UPI,2,Returned,Google Ads,4.3
+374,1036,3800,Home,Card,4,Not Returned,Email,3.8
+375,1159,1154,Home,UPI,1,Returned,Email,2.8
+376,1008,1405,Home,COD,2,Not Returned,Email,4.9
+377,1232,4959,Beauty,COD,1,Not Returned,Instagram Ads,4.1
+378,1098,4320,Fashion,Card,4,Not Returned,Email,4.4
+379,1658,2190,Electronics,COD,4,Not Returned,Organic,2.7
+380,1815,3772,Fashion,Card,7,Not Returned,Instagram Ads,2.6
+381,1207,4580,Electronics,COD,9,Not Returned,Email,2.5
+382,1130,4358,Beauty,UPI,9,Not Returned,Organic,3
+383,1403,4957,Beauty,UPI,5,Not Returned,Organic,3.5
+384,1151,2913,Beauty,UPI,1,Not Returned,Organic,4.8
+385,1053,2403,Beauty,UPI,1,Not Returned,Google Ads,3.6
+386,1119,3320,Electronics,Card,6,Not Returned,Instagram Ads,3.2
+387,1672,1166,Home,COD,2,Not Returned,Organic,3.9
+388,1919,3632,Electronics,Card,8,Not Returned,Google Ads,2.8
+389,1627,888,Fashion,UPI,9,Not Returned,Email,4
+390,1586,4443,Beauty,Card,4,Not Returned,Organic,3.9
+391,1624,3901,Beauty,COD,5,Returned,Google Ads,4.5
+392,1967,541,Fashion,Card,8,Not Returned,Organic,5
+393,1419,1924,Electronics,COD,3,Not Returned,Instagram Ads,3.1
+394,1421,4622,Home,Card,5,Returned,Instagram Ads,3.8
+395,1103,1992,Home,COD,3,Returned,Email,4.8
+396,1851,1959,Fashion,COD,3,Returned,Organic,4.5
+397,1253,3412,Home,UPI,3,Not Returned,Google Ads,3.7
+398,1226,1189,Electronics,COD,7,Not Returned,Email,4.9
+399,1111,2462,Electronics,UPI,7,Not Returned,Organic,2.6
+400,1509,2682,Fashion,UPI,7,Not Returned,Email,4.8
+401,1472,1151,Electronics,UPI,8,Returned,Google Ads,2.6
+402,1098,922,Beauty,Card,5,Not Returned,Email,3.9
+403,1152,3589,Fashion,Card,5,Not Returned,Email,4.7
+404,1860,2279,Electronics,Card,4,Not Returned,Email,3.2
+405,1913,2917,Fashion,Card,7,Returned,Organic,3.7
+406,1895,2532,Home,COD,4,Not Returned,Google Ads,3.3
+407,1877,3576,Electronics,COD,2,Not Returned,Instagram Ads,4.9
+408,1337,4724,Beauty,Card,4,Returned,Organic,4.6
+409,1705,1700,Electronics,COD,8,Returned,Instagram Ads,4.3
+410,1821,485,Fashion,COD,9,Not Returned,Instagram Ads,4
+411,1162,3695,Fashion,UPI,3,Returned,Organic,4.6
+412,1719,2265,Electronics,UPI,7,Not Returned,Organic,3.5
+413,1956,968,Beauty,UPI,9,Not Returned,Google Ads,3.6
+414,1680,3257,Beauty,UPI,4,Not Returned,Google Ads,4.3
+415,1995,4489,Beauty,COD,3,Not Returned,Email,3.4
+416,1160,2361,Fashion,Card,5,Returned,Instagram Ads,2.7
+417,1579,3493,Electronics,COD,1,Returned,Google Ads,2.7
+418,1800,1146,Home,COD,3,Not Returned,Email,2.8
+419,1397,3535,Fashion,COD,8,Not Returned,Google Ads,4.7
+420,1276,4350,Beauty,UPI,8,Not Returned,Organic,3.7
+421,1815,1681,Electronics,UPI,4,Not Returned,Google Ads,4.3
+422,1915,2101,Beauty,UPI,2,Not Returned,Instagram Ads,3.5
+423,1503,3651,Home,Card,8,Returned,Google Ads,3.1
+424,1895,4264,Beauty,COD,8,Not Returned,Instagram Ads,3.4
+425,1391,254,Beauty,Card,4,Returned,Organic,4.5
+426,1134,2023,Home,UPI,3,Not Returned,Instagram Ads,4.1
+427,1194,3662,Electronics,Card,2,Not Returned,Google Ads,4.8
+428,1400,3279,Fashion,COD,9,Not Returned,Email,4.2
+429,1639,1032,Electronics,COD,1,Not Returned,Organic,3.9
+430,1032,4608,Home,UPI,7,Not Returned,Google Ads,4
+431,1687,3006,Beauty,UPI,5,Not Returned,Organic,4.9
+432,1459,2690,Electronics,Card,8,Not Returned,Organic,4.5
+433,1954,527,Fashion,UPI,4,Not Returned,Google Ads,2.6
+434,1882,3510,Home,UPI,7,Not Returned,Google Ads,3.8
+435,1469,3500,Electronics,COD,5,Not Returned,Email,4.2
+436,1374,3875,Fashion,UPI,5,Not Returned,Organic,4.4
+437,1021,3254,Home,UPI,9,Not Returned,Organic,3
+438,1749,2343,Fashion,COD,9,Not Returned,Google Ads,4.7
+439,1669,1511,Home,COD,9,Not Returned,Instagram Ads,4.9
+440,1037,3391,Beauty,Card,6,Returned,Google Ads,3.1
+441,1229,2738,Electronics,UPI,6,Not Returned,Organic,4.7
+442,1364,4183,Fashion,COD,5,Not Returned,Google Ads,2.7
+443,1562,4747,Home,Card,9,Not Returned,Email,2.6
+444,1437,364,Fashion,Card,8,Not Returned,Instagram Ads,2.8
+445,1775,4477,Fashion,UPI,7,Not Returned,Google Ads,2.6
+446,1282,1022,Electronics,UPI,7,Returned,Email,4.6
+447,1026,1143,Beauty,Card,6,Not Returned,Organic,2.6
+448,1225,4625,Fashion,COD,5,Not Returned,Google Ads,3.2
+449,1276,974,Home,Card,4,Not Returned,Organic,2.8
+450,1797,2398,Home,UPI,3,Not Returned,Email,3.2
+451,1608,3356,Beauty,COD,3,Not Returned,Organic,2.7
+452,1283,4442,Home,COD,6,Not Returned,Email,4.2
+453,1878,3895,Beauty,Card,4,Not Returned,Email,2.8
+454,1959,3652,Home,UPI,6,Not Returned,Email,4.6
+455,1480,1114,Electronics,Card,3,Not Returned,Google Ads,4.5
+456,1452,1508,Fashion,Card,4,Not Returned,Organic,2.5
+457,1828,4377,Electronics,Card,9,Not Returned,Organic,4.7
+458,1815,713,Fashion,COD,5,Not Returned,Instagram Ads,2.6
+459,1658,2120,Fashion,COD,7,Returned,Instagram Ads,3.1
+460,1515,3794,Fashion,UPI,2,Not Returned,Instagram Ads,2.6
+461,1546,1609,Electronics,UPI,5,Returned,Instagram Ads,3.3
+462,1191,4766,Fashion,Card,9,Not Returned,Organic,3.8
+463,1048,3390,Electronics,Card,3,Not Returned,Email,4.5
+464,1511,4691,Beauty,Card,9,Not Returned,Email,3.3
+465,1016,1755,Home,UPI,6,Returned,Google Ads,4.3
+466,1171,1004,Home,COD,4,Not Returned,Email,3
+467,1219,1479,Fashion,COD,7,Not Returned,Organic,4.4
+468,1157,3777,Electronics,Card,8,Not Returned,Organic,3.1
+469,1476,3101,Home,Card,6,Not Returned,Organic,2.9
+470,1045,1587,Electronics,Card,5,Not Returned,Google Ads,3
+471,1372,4888,Electronics,Card,6,Returned,Instagram Ads,3
+472,1517,2961,Fashion,UPI,5,Not Returned,Email,3.8
+473,1098,2879,Home,COD,8,Not Returned,Organic,4.6
+474,1891,2306,Fashion,Card,1,Not Returned,Organic,2.7
+475,1744,4423,Fashion,UPI,7,Not Returned,Instagram Ads,4.3
+476,1036,2968,Home,Card,2,Returned,Organic,4.1
+477,1279,4153,Home,Card,9,Not Returned,Email,4.7
+478,1348,3386,Beauty,COD,1,Returned,Google Ads,3.1
+479,1496,3480,Beauty,Card,6,Not Returned,Organic,3.6
+480,1301,2773,Electronics,COD,9,Not Returned,Email,4.8
+481,1180,4816,Home,COD,1,Not Returned,Organic,4.1
+482,1606,2799,Beauty,COD,4,Not Returned,Instagram Ads,3.5
+483,1098,4233,Electronics,UPI,4,Not Returned,Organic,2.8
+484,1699,436,Electronics,UPI,9,Returned,Organic,3.2
+485,1992,1504,Electronics,COD,5,Not Returned,Google Ads,4
+486,1115,3630,Beauty,Card,5,Not Returned,Instagram Ads,4.3
+487,1190,1501,Home,COD,6,Returned,Instagram Ads,2.8
+488,1252,2741,Fashion,Card,1,Not Returned,Google Ads,4
+489,1980,2251,Electronics,COD,1,Not Returned,Organic,3.9
+490,1927,641,Beauty,Card,9,Not Returned,Email,3.8
+491,1982,2276,Beauty,UPI,3,Not Returned,Instagram Ads,4.2
+492,1160,3380,Fashion,Card,4,Not Returned,Instagram Ads,4.6
+493,1255,2857,Fashion,COD,1,Not Returned,Organic,3.3
+494,1322,3998,Beauty,UPI,9,Not Returned,Organic,4.7
+495,1127,1004,Home,Card,8,Not Returned,Instagram Ads,2.9
+496,1017,274,Fashion,Card,2,Not Returned,Organic,2.9
+497,1792,2375,Beauty,Card,8,Not Returned,Email,3.2
+498,1734,4124,Fashion,Card,7,Not Returned,Instagram Ads,2.8
+499,1565,2289,Home,Card,6,Not Returned,Email,3.1
+500,1569,240,Electronics,UPI,1,Not Returned,Email,2.8
+501,1322,2281,Fashion,UPI,7,Not Returned,Organic,4.6
+502,1871,4883,Home,UPI,7,Not Returned,Email,2.8
+503,1685,1822,Beauty,UPI,9,Not Returned,Organic,4.4
+504,1791,541,Fashion,COD,1,Not Returned,Google Ads,2.6
+505,1625,4252,Fashion,UPI,2,Not Returned,Organic,4.9
+506,1287,2274,Beauty,Card,9,Not Returned,Email,4.3
+507,1942,845,Electronics,Card,9,Returned,Google Ads,2.5
+508,1853,4463,Beauty,UPI,6,Not Returned,Organic,4.4
+509,1662,809,Fashion,Card,6,Not Returned,Email,3.8
+510,1961,654,Beauty,UPI,4,Not Returned,Instagram Ads,4.4
+511,1638,3153,Home,Card,4,Not Returned,Instagram Ads,3.8
+512,1154,1908,Beauty,COD,5,Not Returned,Organic,4.1
+513,1489,3672,Fashion,COD,3,Returned,Organic,4.5
+514,1385,3169,Beauty,UPI,1,Not Returned,Instagram Ads,3.5
+515,1985,3228,Electronics,UPI,1,Not Returned,Email,2.5
+516,1784,4997,Beauty,UPI,7,Not Returned,Email,4.6
+517,1103,2881,Electronics,Card,1,Returned,Email,3.5
+518,1928,3829,Home,UPI,1,Returned,Organic,3.7
+519,1392,4425,Electronics,COD,3,Not Returned,Google Ads,2.5
+520,1810,3267,Beauty,Card,4,Not Returned,Google Ads,3.7
+521,1245,1586,Fashion,UPI,4,Not Returned,Google Ads,5
+522,1175,3976,Electronics,Card,2,Not Returned,Google Ads,3.2
+523,1038,3066,Home,Card,1,Not Returned,Google Ads,3.5
+524,1476,4988,Electronics,UPI,3,Returned,Organic,4.2
+525,1681,3563,Electronics,Card,4,Not Returned,Organic,4.5
+526,1758,4324,Electronics,COD,3,Not Returned,Google Ads,3.5
+527,1537,348,Home,COD,8,Not Returned,Organic,3.3
+528,1866,4050,Beauty,Card,1,Not Returned,Organic,4.8
+529,1817,2258,Electronics,UPI,2,Not Returned,Google Ads,4.2
+530,1920,1336,Electronics,Card,7,Not Returned,Email,2.8
+531,1407,386,Fashion,COD,4,Not Returned,Organic,2.7
+532,1524,3054,Home,Card,8,Returned,Email,3.7
+533,1827,1450,Electronics,Card,3,Returned,Organic,3.1
+534,1505,1533,Home,COD,6,Not Returned,Organic,3.1
+535,1902,4393,Electronics,Card,9,Returned,Google Ads,4.7
+536,1824,4350,Beauty,Card,1,Not Returned,Organic,2.7
+537,1035,2911,Beauty,UPI,1,Not Returned,Instagram Ads,4.3
+538,1684,4701,Electronics,UPI,8,Not Returned,Instagram Ads,3.2
+539,1019,1985,Beauty,COD,3,Not Returned,Google Ads,4.4
+540,1320,950,Electronics,COD,5,Not Returned,Email,4.3
+541,1775,1962,Beauty,COD,1,Not Returned,Email,2.5
+542,1511,4120,Fashion,UPI,5,Not Returned,Email,3.8
+543,1399,4660,Fashion,COD,6,Returned,Instagram Ads,2.8
+544,1653,681,Fashion,COD,8,Not Returned,Email,4.7
+545,1971,353,Home,COD,3,Not Returned,Email,4.7
+546,1882,1724,Home,UPI,3,Not Returned,Google Ads,3.5
+547,1470,2320,Fashion,Card,9,Returned,Email,3.6
+548,1142,2543,Home,COD,4,Not Returned,Instagram Ads,3.3
+549,1091,1440,Beauty,Card,4,Not Returned,Instagram Ads,4.3
+550,1353,260,Electronics,COD,7,Not Returned,Instagram Ads,3.4
+551,1833,1138,Electronics,Card,2,Not Returned,Google Ads,3.2
+552,1799,1839,Electronics,UPI,8,Not Returned,Google Ads,3.6
+553,1726,4320,Fashion,UPI,6,Not Returned,Organic,2.7
+554,1958,4426,Home,COD,3,Not Returned,Email,4.4
+555,1853,3769,Beauty,Card,9,Not Returned,Google Ads,2.5
+556,1050,1452,Beauty,UPI,5,Not Returned,Instagram Ads,4.1
+557,1664,4403,Fashion,COD,8,Returned,Instagram Ads,3
+558,1697,371,Beauty,COD,7,Returned,Google Ads,3.1
+559,1574,1658,Beauty,UPI,8,Not Returned,Google Ads,4.1
+560,1189,3749,Beauty,UPI,7,Not Returned,Google Ads,5
+561,1124,4397,Beauty,COD,3,Not Returned,Organic,4.4
+562,1149,2522,Home,Card,2,Returned,Instagram Ads,3.1
+563,1313,1836,Beauty,Card,7,Not Returned,Organic,2.9
+564,1569,3315,Electronics,Card,3,Returned,Organic,4.7
+565,1341,4290,Fashion,COD,3,Returned,Email,3.6
+566,1304,3204,Home,UPI,2,Not Returned,Instagram Ads,2.8
+567,1691,529,Beauty,COD,4,Returned,Instagram Ads,4.7
+568,1681,3840,Home,UPI,8,Not Returned,Google Ads,4.5
+569,1837,4094,Beauty,Card,1,Not Returned,Google Ads,5
+570,1782,4307,Electronics,Card,1,Not Returned,Email,4.8
+571,1053,1541,Fashion,UPI,5,Returned,Organic,4.6
+572,1443,3863,Beauty,UPI,5,Returned,Google Ads,2.6
+573,1612,415,Beauty,COD,1,Returned,Google Ads,2.8
+574,1992,538,Beauty,Card,6,Returned,Instagram Ads,3.9
+575,1263,4262,Beauty,COD,1,Not Returned,Instagram Ads,3.8
+576,1052,2908,Fashion,COD,5,Not Returned,Google Ads,3.6
+577,1571,3352,Fashion,COD,9,Not Returned,Instagram Ads,3.5
+578,1619,1950,Electronics,Card,5,Not Returned,Email,3.6
+579,1004,2621,Fashion,COD,6,Not Returned,Google Ads,3.9
+580,1102,909,Beauty,COD,8,Not Returned,Instagram Ads,2.5
+581,1195,3926,Electronics,COD,1,Not Returned,Email,3.2
+582,1773,3842,Electronics,COD,2,Not Returned,Instagram Ads,3.8
+583,1876,4193,Electronics,COD,9,Not Returned,Instagram Ads,4.3
+584,1991,688,Beauty,COD,3,Not Returned,Instagram Ads,2.9
+585,1883,246,Home,Card,6,Not Returned,Google Ads,3.9
+586,1349,3559,Beauty,COD,5,Not Returned,Organic,4.3
+587,1046,600,Fashion,UPI,2,Not Returned,Instagram Ads,3.6
+588,1866,4190,Fashion,COD,7,Not Returned,Email,2.6
+589,1822,3357,Beauty,COD,4,Not Returned,Google Ads,3.6
+590,1935,4545,Beauty,Card,1,Not Returned,Google Ads,3.2
+591,1819,590,Electronics,Card,4,Not Returned,Email,4.8
+592,1655,4053,Beauty,UPI,6,Not Returned,Instagram Ads,2.8
+593,1268,4630,Electronics,UPI,7,Not Returned,Organic,4.1
+594,1369,828,Fashion,Card,7,Returned,Instagram Ads,2.6
+595,1635,4432,Electronics,Card,7,Returned,Email,3.6
+596,1105,3130,Beauty,COD,3,Not Returned,Google Ads,3.9
+597,1669,1721,Fashion,Card,6,Not Returned,Organic,3.2
+598,1658,1026,Home,UPI,8,Not Returned,Google Ads,3.6
+599,1656,1700,Electronics,COD,4,Not Returned,Email,2.9
+600,1119,3494,Fashion,UPI,8,Not Returned,Instagram Ads,3.3
+601,1830,2619,Electronics,COD,2,Not Returned,Organic,4.1
+602,1786,1134,Fashion,Card,9,Not Returned,Google Ads,3.3
+603,1603,3242,Fashion,UPI,9,Not Returned,Google Ads,4.7
+604,1057,4697,Electronics,COD,8,Not Returned,Google Ads,4.1
+605,1950,1666,Home,COD,1,Returned,Instagram Ads,3.6
+606,1345,3761,Fashion,Card,2,Returned,Organic,2.6
+607,1740,814,Fashion,Card,6,Not Returned,Instagram Ads,3.7
+608,1473,1382,Fashion,Card,5,Not Returned,Instagram Ads,4.4
+609,1116,3423,Home,UPI,9,Not Returned,Instagram Ads,3.2
+610,1829,2867,Home,COD,5,Returned,Email,4.5
+611,1790,330,Beauty,Card,2,Not Returned,Email,3.1
+612,1126,3183,Electronics,UPI,4,Returned,Email,4.6
+613,1392,4478,Home,UPI,9,Returned,Organic,2.7
+614,1907,4659,Electronics,UPI,1,Not Returned,Instagram Ads,4.7
+615,1640,238,Beauty,Card,1,Not Returned,Instagram Ads,3.7
+616,1057,4159,Electronics,Card,7,Returned,Email,3.2
+617,1633,3787,Home,COD,3,Returned,Instagram Ads,3.2
+618,1512,1120,Electronics,COD,2,Not Returned,Instagram Ads,3.6
+619,1750,2969,Home,Card,9,Returned,Google Ads,5
+620,1801,4311,Electronics,UPI,3,Not Returned,Instagram Ads,3.1
+621,1095,692,Home,UPI,2,Not Returned,Google Ads,2.8
+622,1637,1331,Home,UPI,8,Returned,Instagram Ads,4
+623,1117,3721,Electronics,COD,6,Returned,Organic,3.7
+624,1559,510,Beauty,UPI,6,Not Returned,Email,3.8
+625,1600,938,Fashion,COD,7,Not Returned,Google Ads,4.2
+626,1487,3441,Beauty,COD,7,Not Returned,Email,3.2
+627,1236,745,Electronics,UPI,6,Not Returned,Google Ads,4.8
+628,1884,2661,Beauty,UPI,4,Not Returned,Google Ads,3.6
+629,1896,4546,Home,Card,9,Not Returned,Google Ads,2.8
+630,1271,2004,Fashion,Card,6,Not Returned,Organic,4.4
+631,1188,3412,Electronics,UPI,4,Not Returned,Instagram Ads,4.1
+632,1998,4010,Electronics,COD,3,Not Returned,Google Ads,3.3
+633,1703,1013,Electronics,COD,4,Not Returned,Organic,4.1
+634,1446,4324,Fashion,COD,3,Not Returned,Google Ads,3
+635,1580,2232,Home,COD,2,Not Returned,Instagram Ads,3.6
+636,1789,4772,Electronics,COD,5,Returned,Google Ads,4.7
+637,1860,4613,Beauty,Card,2,Not Returned,Organic,2.8
+638,1246,444,Electronics,UPI,6,Not Returned,Instagram Ads,3.5
+639,1962,4992,Electronics,Card,3,Returned,Organic,4.6
+640,1075,471,Electronics,COD,6,Returned,Instagram Ads,4.9
+641,1153,3711,Electronics,COD,9,Not Returned,Instagram Ads,3.6
+642,1655,1971,Home,COD,1,Not Returned,Email,3.8
+643,1434,1462,Beauty,COD,6,Not Returned,Email,3.9
+644,1996,2624,Home,UPI,9,Not Returned,Email,4.8
+645,1085,4561,Beauty,COD,4,Not Returned,Instagram Ads,4.6
+646,1696,1120,Electronics,UPI,2,Returned,Google Ads,2.9
+647,1284,3630,Fashion,COD,4,Not Returned,Organic,3.6
+648,1973,4635,Home,UPI,1,Not Returned,Organic,3.7
+649,1219,4684,Fashion,Card,3,Not Returned,Organic,4.5
+650,1068,2824,Home,COD,9,Not Returned,Email,4
+651,1046,3960,Electronics,UPI,5,Not Returned,Instagram Ads,4.1
+652,1093,2250,Home,Card,6,Returned,Email,5
+653,1749,3700,Electronics,COD,3,Not Returned,Google Ads,2.7
+654,1957,1365,Home,COD,5,Returned,Instagram Ads,3.1
+655,1452,575,Electronics,COD,8,Not Returned,Organic,3.5
+656,1203,2233,Electronics,UPI,6,Returned,Email,3.4
+657,1911,345,Beauty,UPI,4,Returned,Email,2.6
+658,1217,4588,Electronics,Card,2,Not Returned,Google Ads,2.7
+659,1473,631,Beauty,UPI,9,Not Returned,Google Ads,4.2
+660,1431,904,Electronics,UPI,1,Not Returned,Email,4.7
+661,1340,2832,Fashion,COD,1,Returned,Google Ads,3.8
+662,1550,4694,Electronics,COD,4,Returned,Organic,3.8
+663,1611,1163,Fashion,COD,7,Not Returned,Google Ads,3.1
+664,1288,2434,Fashion,COD,1,Returned,Google Ads,4.4
+665,1253,2241,Electronics,COD,9,Returned,Email,4.4
+666,1733,2028,Fashion,COD,4,Not Returned,Email,4
+667,1356,2308,Beauty,COD,3,Not Returned,Instagram Ads,3
+668,1022,4268,Home,Card,1,Not Returned,Instagram Ads,2.7
+669,1761,1138,Electronics,Card,4,Not Returned,Email,2.7
+670,1521,1006,Fashion,Card,9,Not Returned,Google Ads,4
+671,1757,1663,Electronics,Card,6,Not Returned,Google Ads,4.6
+672,1836,3615,Beauty,COD,6,Not Returned,Instagram Ads,4.6
+673,1099,210,Electronics,Card,1,Not Returned,Instagram Ads,3.7
+674,1801,2068,Electronics,COD,2,Returned,Instagram Ads,4.5
+675,1179,1084,Fashion,Card,6,Not Returned,Organic,4.9
+676,1222,3764,Beauty,UPI,2,Returned,Organic,3.2
+677,1905,1589,Home,Card,3,Not Returned,Instagram Ads,3.5
+678,1761,3601,Home,Card,4,Returned,Google Ads,4.8
+679,1658,4521,Fashion,COD,5,Not Returned,Instagram Ads,3.3
+680,1441,1024,Electronics,Card,9,Not Returned,Organic,4.8
+681,1607,2465,Fashion,UPI,4,Returned,Google Ads,5
+682,1768,1136,Fashion,COD,9,Returned,Organic,4.2
+683,1324,3000,Fashion,COD,3,Not Returned,Google Ads,4.5
+684,1515,2753,Electronics,Card,8,Not Returned,Organic,4.4
+685,1015,4045,Beauty,COD,1,Not Returned,Google Ads,4.2
+686,1791,1996,Fashion,COD,9,Not Returned,Google Ads,3.3
+687,1335,253,Electronics,COD,9,Not Returned,Google Ads,2.6
+688,1758,926,Beauty,COD,2,Not Returned,Google Ads,3.4
+689,1257,2936,Fashion,COD,4,Not Returned,Email,4.2
+690,1496,3370,Home,COD,8,Not Returned,Organic,2.8
+691,1987,2113,Beauty,UPI,7,Not Returned,Organic,2.5
+692,1895,1796,Fashion,Card,1,Not Returned,Email,2.8
+693,1159,2114,Beauty,UPI,5,Not Returned,Google Ads,4.3
+694,1474,2666,Beauty,COD,7,Not Returned,Google Ads,4.9
+695,1851,2937,Beauty,COD,4,Not Returned,Organic,5
+696,1663,1049,Beauty,Card,1,Returned,Email,3.7
+697,1907,2309,Beauty,UPI,9,Returned,Google Ads,4.7
+698,1689,202,Beauty,Card,5,Not Returned,Google Ads,4.3
+699,1674,4455,Fashion,UPI,2,Not Returned,Google Ads,3.8
+700,1379,4269,Home,COD,8,Not Returned,Instagram Ads,3.9
+701,1544,1092,Electronics,Card,2,Returned,Email,2.8
+702,1928,2230,Beauty,Card,3,Not Returned,Google Ads,4.8
+703,1956,3360,Electronics,COD,1,Not Returned,Instagram Ads,3.4
+704,1690,2576,Fashion,Card,2,Returned,Email,3.6
+705,1426,4875,Beauty,UPI,7,Not Returned,Google Ads,4.2
+706,1612,2133,Home,UPI,2,Not Returned,Organic,3.3
+707,1267,1580,Electronics,UPI,6,Not Returned,Instagram Ads,3.1
+708,1834,3881,Beauty,UPI,3,Not Returned,Instagram Ads,4.1
+709,1576,1490,Fashion,COD,4,Not Returned,Google Ads,2.6
+710,1416,1840,Home,Card,8,Not Returned,Google Ads,4.3
+711,1167,2882,Electronics,UPI,3,Not Returned,Instagram Ads,3.8
+712,1841,1187,Electronics,COD,6,Not Returned,Organic,4
+713,1042,1418,Beauty,Card,1,Not Returned,Organic,4.1
+714,1555,1555,Home,Card,7,Not Returned,Email,3.8
+715,1284,4465,Home,COD,8,Not Returned,Google Ads,4
+716,1396,4816,Home,COD,8,Not Returned,Organic,4.2
+717,1011,4335,Home,UPI,3,Returned,Email,4.4
+718,1606,1760,Fashion,Card,1,Not Returned,Organic,4.3
+719,1301,1618,Home,Card,9,Not Returned,Google Ads,4.7
+720,1897,1154,Electronics,COD,6,Returned,Email,3
+721,1252,1183,Electronics,Card,9,Not Returned,Email,3.5
+722,1498,1174,Fashion,UPI,7,Returned,Email,4.9
+723,1753,4333,Electronics,Card,1,Not Returned,Organic,3.5
+724,1034,4172,Electronics,COD,1,Not Returned,Google Ads,2.8
+725,1726,1113,Home,COD,6,Not Returned,Email,3.8
+726,1848,4749,Electronics,UPI,5,Returned,Instagram Ads,2.8
+727,1089,236,Fashion,UPI,9,Returned,Google Ads,3
+728,1775,3587,Home,Card,2,Not Returned,Instagram Ads,5
+729,1604,1911,Beauty,Card,8,Not Returned,Instagram Ads,3.9
+730,1921,3220,Home,COD,5,Not Returned,Email,3.2
+731,1969,995,Fashion,UPI,2,Not Returned,Email,5
+732,1601,4236,Home,UPI,6,Not Returned,Organic,4.9
+733,1417,4888,Home,UPI,8,Not Returned,Organic,3.6
+734,1114,3311,Fashion,Card,4,Not Returned,Organic,3.2
+735,1616,1524,Home,UPI,2,Not Returned,Google Ads,4.6
+736,1902,517,Fashion,COD,5,Not Returned,Organic,4.3
+737,1195,2596,Fashion,COD,2,Not Returned,Instagram Ads,4.2
+738,1825,2362,Beauty,Card,2,Returned,Organic,4.7
+739,1500,2945,Electronics,Card,6,Not Returned,Email,4.2
+740,1625,1791,Electronics,UPI,9,Not Returned,Organic,3.2
+741,1492,3311,Home,Card,4,Returned,Google Ads,4.2
+742,1074,4130,Home,COD,6,Returned,Google Ads,3.3
+743,1412,2196,Beauty,UPI,7,Not Returned,Instagram Ads,4.4
+744,1375,1512,Beauty,COD,6,Not Returned,Google Ads,4
+745,1419,1485,Beauty,UPI,8,Not Returned,Organic,2.7
+746,1728,4511,Fashion,Card,4,Not Returned,Email,3.8
+747,1276,2583,Beauty,UPI,1,Not Returned,Google Ads,3.4
+748,1760,3439,Beauty,UPI,7,Not Returned,Instagram Ads,3.3
+749,1675,2339,Home,COD,3,Not Returned,Organic,4
+750,1393,1904,Beauty,COD,6,Not Returned,Instagram Ads,3.3
+751,1868,562,Fashion,UPI,2,Not Returned,Google Ads,4.4
+752,1456,2804,Fashion,Card,9,Not Returned,Google Ads,2.7
+753,1919,1916,Home,Card,1,Not Returned,Instagram Ads,4.2
+754,1191,4651,Beauty,COD,6,Not Returned,Organic,4.5
+755,1738,4486,Beauty,Card,6,Returned,Google Ads,4.2
+756,1688,3938,Fashion,COD,5,Returned,Email,3.7
+757,1098,2669,Beauty,Card,5,Not Returned,Google Ads,4.9
+758,1547,4995,Beauty,UPI,1,Not Returned,Organic,3.2
+759,1977,756,Beauty,COD,5,Not Returned,Google Ads,2.5
+760,1998,1025,Electronics,COD,2,Returned,Instagram Ads,3.6
+761,1095,3008,Home,UPI,7,Returned,Google Ads,2.6
+762,1663,4721,Electronics,COD,3,Not Returned,Google Ads,4.9
+763,1662,2919,Home,Card,4,Not Returned,Organic,3
+764,1189,3708,Fashion,Card,3,Not Returned,Instagram Ads,4.5
+765,1735,3941,Beauty,COD,3,Not Returned,Organic,4.4
+766,1036,1774,Home,Card,4,Not Returned,Google Ads,3
+767,1779,4198,Electronics,COD,5,Not Returned,Email,4.1
+768,1368,2329,Beauty,UPI,1,Not Returned,Google Ads,2.6
+769,1694,2603,Fashion,COD,4,Not Returned,Organic,3.7
+770,1524,3529,Home,UPI,8,Not Returned,Email,2.5
+771,1278,788,Home,Card,7,Not Returned,Organic,4.8
+772,1216,2212,Home,UPI,9,Not Returned,Organic,4.9
+773,1866,1747,Beauty,Card,5,Not Returned,Instagram Ads,3.1
+774,1872,494,Electronics,COD,4,Returned,Email,3
+775,1797,2185,Electronics,Card,8,Not Returned,Google Ads,4.4
+776,1272,3317,Home,COD,9,Not Returned,Organic,3.1
+777,1880,1890,Fashion,COD,7,Not Returned,Google Ads,4.7
+778,1061,1336,Fashion,UPI,7,Not Returned,Instagram Ads,3.9
+779,1595,2264,Electronics,UPI,5,Not Returned,Instagram Ads,3.4
+780,1879,4655,Fashion,UPI,4,Returned,Email,4.6
+781,1728,4995,Electronics,UPI,1,Not Returned,Instagram Ads,3.7
+782,1341,4743,Home,Card,7,Not Returned,Instagram Ads,4.8
+783,1396,4970,Electronics,Card,1,Not Returned,Google Ads,4.8
+784,1698,1207,Electronics,Card,1,Not Returned,Instagram Ads,2.9
+785,1018,2714,Home,COD,5,Not Returned,Instagram Ads,2.5
+786,1176,3726,Fashion,Card,9,Not Returned,Organic,5
+787,1611,4881,Electronics,Card,6,Not Returned,Instagram Ads,4.8
+788,1395,1447,Electronics,Card,3,Not Returned,Organic,2.6
+789,1444,4102,Home,UPI,3,Not Returned,Instagram Ads,4.6
+790,1232,1635,Fashion,Card,7,Not Returned,Instagram Ads,3.6
+791,1914,771,Electronics,COD,6,Not Returned,Email,3.1
+792,1075,2582,Home,UPI,9,Not Returned,Email,4.7
+793,1264,1445,Electronics,COD,6,Not Returned,Organic,3
+794,1454,2284,Beauty,Card,5,Not Returned,Instagram Ads,4.9
+795,1795,477,Home,UPI,7,Not Returned,Google Ads,3
+796,1717,2087,Fashion,COD,1,Not Returned,Email,4
+797,1734,4779,Fashion,Card,7,Not Returned,Google Ads,3.1
+798,1383,1465,Fashion,COD,3,Not Returned,Email,3.9
+799,1563,1240,Fashion,COD,9,Returned,Email,4.2
+800,1850,1117,Electronics,COD,6,Returned,Instagram Ads,3
+801,1505,1085,Electronics,Card,9,Not Returned,Email,3.8
+802,1366,2952,Fashion,Card,5,Not Returned,Google Ads,3.7
+803,1143,221,Fashion,COD,7,Not Returned,Email,2.7
+804,1884,4769,Fashion,UPI,4,Not Returned,Organic,4.5
+805,1068,3391,Electronics,UPI,7,Not Returned,Instagram Ads,3.3
+806,1098,2553,Fashion,Card,1,Not Returned,Instagram Ads,3.9
+807,1395,4999,Fashion,Card,7,Not Returned,Organic,3.8
+808,1024,886,Beauty,Card,8,Returned,Organic,3.8
+809,1947,484,Beauty,Card,5,Not Returned,Organic,2.8
+810,1890,3947,Fashion,Card,2,Not Returned,Email,3.6
+811,1468,962,Home,UPI,5,Returned,Instagram Ads,3.6
+812,1483,2628,Fashion,Card,6,Not Returned,Organic,4.3
+813,1564,2707,Beauty,COD,2,Returned,Email,4.6
+814,1150,228,Home,COD,6,Not Returned,Organic,3.9
+815,1143,1106,Home,UPI,6,Not Returned,Google Ads,2.7
+816,1568,3304,Fashion,COD,1,Not Returned,Google Ads,3.1
+817,1038,4199,Beauty,UPI,1,Not Returned,Instagram Ads,2.9
+818,1108,3194,Beauty,UPI,3,Not Returned,Email,2.8
+819,1692,2706,Home,COD,3,Not Returned,Google Ads,3.4
+820,1041,4865,Fashion,Card,4,Not Returned,Google Ads,3.1
+821,1185,3809,Electronics,COD,2,Not Returned,Email,3
+822,1934,3753,Electronics,COD,9,Not Returned,Organic,2.6
+823,1397,1653,Beauty,UPI,7,Not Returned,Email,2.5
+824,1222,3556,Electronics,COD,7,Not Returned,Organic,2.8
+825,1633,715,Beauty,UPI,6,Not Returned,Google Ads,2.9
+826,1132,238,Beauty,Card,3,Not Returned,Google Ads,3.6
+827,1162,3542,Beauty,Card,6,Not Returned,Google Ads,3.8
+828,1214,1086,Electronics,Card,8,Not Returned,Instagram Ads,2.9
+829,1732,3044,Beauty,COD,8,Not Returned,Instagram Ads,3.6
+830,1234,2404,Home,UPI,9,Not Returned,Instagram Ads,3.4
+831,1842,1298,Fashion,Card,1,Not Returned,Email,3
+832,1657,2023,Fashion,UPI,1,Not Returned,Google Ads,2.5
+833,1750,3401,Beauty,UPI,3,Not Returned,Google Ads,3.7
+834,1587,3355,Fashion,Card,3,Not Returned,Email,4.2
+835,1008,3293,Electronics,Card,8,Not Returned,Instagram Ads,3.1
+836,1073,3730,Electronics,UPI,1,Not Returned,Email,2.8
+837,1953,3978,Fashion,Card,2,Not Returned,Instagram Ads,4.7
+838,1491,3096,Electronics,UPI,2,Not Returned,Google Ads,3.2
+839,1912,3653,Fashion,UPI,3,Returned,Organic,3.1
+840,1252,3711,Fashion,Card,6,Returned,Instagram Ads,4.6
+841,1229,1188,Fashion,COD,1,Returned,Google Ads,4.5
+842,1518,4316,Beauty,Card,2,Not Returned,Google Ads,3.6
+843,1173,4226,Fashion,COD,1,Returned,Organic,3.7
+844,1652,4379,Beauty,UPI,5,Returned,Google Ads,3
+845,1167,1882,Fashion,UPI,7,Not Returned,Google Ads,2.7
+846,1169,4865,Fashion,COD,8,Not Returned,Instagram Ads,3.9
+847,1392,4163,Fashion,UPI,1,Not Returned,Instagram Ads,2.7
+848,1945,1133,Electronics,COD,7,Not Returned,Organic,3.6
+849,1794,3798,Beauty,COD,5,Returned,Organic,4.9
+850,1633,3433,Beauty,UPI,1,Not Returned,Google Ads,4.9
+851,1193,2180,Fashion,COD,3,Not Returned,Instagram Ads,3.1
+852,1516,2055,Fashion,Card,7,Not Returned,Organic,4.1
+853,1028,3256,Electronics,Card,1,Not Returned,Organic,3.7
+854,1164,992,Electronics,UPI,7,Not Returned,Email,4.7
+855,1421,991,Electronics,UPI,5,Not Returned,Organic,3.2
+856,1338,2009,Beauty,COD,1,Not Returned,Google Ads,2.5
+857,1647,2455,Beauty,COD,1,Returned,Instagram Ads,2.9
+858,1495,3810,Beauty,COD,1,Returned,Organic,3.4
+859,1364,1807,Fashion,COD,9,Returned,Email,3.3
+860,1832,1184,Beauty,Card,3,Not Returned,Instagram Ads,4.5
+861,1341,3876,Home,Card,5,Not Returned,Organic,4.2
+862,1499,3580,Home,UPI,9,Returned,Email,3.2
+863,1656,719,Electronics,COD,6,Not Returned,Organic,3.6
+864,1510,790,Beauty,COD,9,Not Returned,Instagram Ads,2.7
+865,1326,1250,Home,UPI,8,Returned,Instagram Ads,4.7
+866,1216,3833,Electronics,COD,8,Not Returned,Instagram Ads,4.8
+867,1300,4644,Beauty,COD,1,Returned,Google Ads,4.9
+868,1131,1159,Fashion,COD,9,Not Returned,Organic,4.7
+869,1803,892,Home,COD,6,Not Returned,Google Ads,2.9
+870,1069,4099,Fashion,COD,9,Not Returned,Instagram Ads,2.6
+871,1251,4673,Beauty,UPI,3,Returned,Email,3.9
+872,1414,3146,Home,COD,3,Not Returned,Organic,4.8
+873,1786,726,Beauty,UPI,6,Returned,Google Ads,2.9
+874,1444,3424,Fashion,COD,9,Returned,Organic,2.5
+875,1875,2453,Home,Card,7,Not Returned,Email,4.5
+876,1181,3544,Fashion,Card,3,Not Returned,Google Ads,2.7
+877,1166,4165,Beauty,Card,3,Not Returned,Instagram Ads,3.5
+878,1090,2075,Beauty,Card,2,Not Returned,Google Ads,4.2
+879,1713,1963,Fashion,UPI,9,Not Returned,Organic,3.1
+880,1857,720,Home,UPI,3,Returned,Organic,2.7
+881,1530,1216,Fashion,COD,5,Returned,Organic,4.4
+882,1038,316,Beauty,Card,9,Not Returned,Organic,4.1
+883,1125,2633,Fashion,UPI,8,Not Returned,Instagram Ads,5
+884,1450,783,Beauty,COD,2,Not Returned,Google Ads,3.4
+885,1172,594,Fashion,COD,3,Not Returned,Instagram Ads,2.7
+886,1652,3988,Home,UPI,2,Not Returned,Instagram Ads,4.3
+887,1753,2968,Home,Card,8,Not Returned,Instagram Ads,3.8
+888,1219,4367,Fashion,COD,6,Not Returned,Organic,3
+889,1637,4060,Fashion,Card,6,Not Returned,Organic,4.5
+890,1057,473,Home,Card,9,Not Returned,Organic,3
+891,1659,2213,Beauty,Card,8,Not Returned,Google Ads,3.2
+892,1475,4633,Home,COD,4,Not Returned,Email,2.7
+893,1455,1589,Beauty,Card,4,Not Returned,Organic,3.5
+894,1828,3766,Fashion,COD,9,Not Returned,Google Ads,3.5
+895,1894,4902,Fashion,Card,1,Not Returned,Organic,3.8
+896,1360,365,Beauty,COD,2,Not Returned,Organic,4.3
+897,1934,1767,Fashion,Card,2,Returned,Instagram Ads,4.8
+898,1000,928,Beauty,UPI,6,Not Returned,Instagram Ads,2.8
+899,1386,2243,Electronics,Card,4,Not Returned,Instagram Ads,2.6
+900,1972,4397,Home,Card,3,Not Returned,Google Ads,2.5
+901,1347,3696,Electronics,COD,3,Not Returned,Email,2.9
+902,1189,978,Beauty,COD,3,Not Returned,Email,4.1
+903,1504,413,Home,Card,6,Not Returned,Google Ads,4.3
+904,1190,3962,Beauty,UPI,8,Not Returned,Organic,4.5
+905,1507,1776,Home,UPI,7,Not Returned,Google Ads,3.1
+906,1368,2648,Home,COD,4,Not Returned,Organic,3.3
+907,1408,3136,Home,UPI,4,Not Returned,Google Ads,3.7
+908,1823,3317,Home,Card,2,Returned,Google Ads,2.7
+909,1928,791,Beauty,COD,1,Not Returned,Google Ads,4
+910,1933,2920,Home,Card,9,Returned,Email,5
+911,1116,913,Home,COD,2,Not Returned,Instagram Ads,3.4
+912,1133,1135,Electronics,COD,8,Not Returned,Google Ads,4.4
+913,1057,4537,Fashion,COD,9,Not Returned,Email,3.8
+914,1555,201,Fashion,COD,4,Not Returned,Instagram Ads,2.8
+915,1684,3048,Electronics,UPI,8,Returned,Instagram Ads,4
+916,1671,4244,Electronics,Card,9,Not Returned,Google Ads,3.2
+917,1172,2149,Beauty,Card,5,Not Returned,Organic,2.6
+918,1828,1117,Beauty,Card,7,Not Returned,Organic,4.1
+919,1814,3374,Beauty,COD,4,Not Returned,Organic,4.6
+920,1148,2441,Electronics,UPI,1,Returned,Google Ads,3.4
+921,1079,289,Electronics,Card,3,Returned,Organic,3.5
+922,1885,1909,Home,UPI,5,Returned,Email,4.7
+923,1212,2369,Beauty,COD,3,Returned,Email,4.5
+924,1202,4438,Beauty,Card,7,Not Returned,Email,4.3
+925,1763,3241,Beauty,UPI,9,Not Returned,Email,3.1
+926,1228,305,Fashion,COD,6,Not Returned,Instagram Ads,4.8
+927,1675,1086,Home,UPI,1,Not Returned,Email,2.9
+928,1226,627,Beauty,Card,7,Returned,Organic,4.1
+929,1658,2095,Beauty,Card,3,Not Returned,Google Ads,2.6
+930,1531,516,Beauty,COD,5,Returned,Organic,4.1
+931,1440,834,Fashion,COD,4,Not Returned,Email,3.2
+932,1401,2125,Fashion,COD,5,Not Returned,Instagram Ads,3.6
+933,1046,2256,Electronics,UPI,5,Returned,Email,3.4
+934,1232,3344,Home,UPI,6,Not Returned,Google Ads,2.9
+935,1304,2470,Electronics,UPI,6,Not Returned,Organic,4.1
+936,1525,1639,Home,COD,8,Not Returned,Google Ads,4.7
+937,1142,752,Fashion,Card,8,Not Returned,Google Ads,4.9
+938,1414,915,Beauty,Card,9,Returned,Google Ads,3
+939,1512,4111,Electronics,UPI,8,Not Returned,Organic,4.3
+940,1372,1913,Beauty,UPI,2,Not Returned,Email,4.2
+941,1565,3589,Electronics,Card,1,Returned,Google Ads,3.4
+942,1885,1307,Fashion,Card,2,Not Returned,Organic,2.5
+943,1258,4406,Fashion,UPI,2,Returned,Instagram Ads,4.2
+944,1655,450,Fashion,UPI,3,Not Returned,Organic,4.9
+945,1470,2630,Electronics,Card,7,Returned,Instagram Ads,4.1
+946,1952,2254,Home,COD,2,Not Returned,Organic,3.6
+947,1970,658,Electronics,UPI,1,Not Returned,Email,3.8
+948,1011,407,Home,Card,6,Not Returned,Google Ads,3
+949,1329,1099,Electronics,Card,9,Not Returned,Email,4.4
+950,1735,3661,Electronics,Card,3,Not Returned,Organic,4.4
+951,1783,3585,Fashion,Card,6,Not Returned,Google Ads,2.9
+952,1967,221,Beauty,COD,3,Not Returned,Instagram Ads,4.7
+953,1357,609,Beauty,Card,1,Not Returned,Organic,3.2
+954,1971,1094,Home,UPI,5,Returned,Google Ads,5
+955,1407,714,Beauty,COD,4,Returned,Instagram Ads,3.5
+956,1667,4309,Electronics,Card,7,Not Returned,Instagram Ads,2.9
+957,1372,2334,Electronics,COD,6,Not Returned,Email,3.4
+958,1007,3795,Fashion,UPI,7,Not Returned,Organic,3.6
+959,1121,3156,Fashion,Card,5,Not Returned,Instagram Ads,2.7
+960,1347,1760,Beauty,UPI,4,Not Returned,Google Ads,3.9
+961,1675,1466,Home,Card,7,Not Returned,Instagram Ads,4
+962,1089,2369,Beauty,Card,7,Not Returned,Instagram Ads,4.3
+963,1647,3838,Beauty,Card,6,Not Returned,Email,2.6
+964,1697,949,Beauty,Card,8,Returned,Email,3.9
+965,1315,3627,Beauty,Card,4,Not Returned,Google Ads,2.6
+966,1177,4980,Electronics,COD,5,Returned,Email,4.3
+967,1539,2127,Home,Card,4,Returned,Instagram Ads,2.6
+968,1731,4004,Electronics,Card,1,Not Returned,Instagram Ads,4.8
+969,1868,3902,Home,COD,8,Not Returned,Email,4.3
+970,1040,2556,Fashion,COD,1,Not Returned,Instagram Ads,3.8
+971,1739,4990,Beauty,COD,5,Not Returned,Instagram Ads,3.6
+972,1703,2535,Electronics,COD,6,Not Returned,Google Ads,2.8
+973,1922,506,Home,COD,6,Returned,Email,3.2
+974,1501,3865,Fashion,COD,5,Not Returned,Instagram Ads,4.7
+975,1958,2189,Fashion,Card,3,Not Returned,Email,4.8
+976,1144,861,Beauty,Card,5,Not Returned,Google Ads,2.5
+977,1200,4844,Home,UPI,8,Not Returned,Email,4
+978,1928,511,Electronics,Card,2,Not Returned,Instagram Ads,4.3
+979,1723,3120,Beauty,Card,6,Not Returned,Email,4
+980,1460,1282,Electronics,COD,9,Not Returned,Instagram Ads,2.7
+981,1731,3171,Fashion,COD,8,Not Returned,Instagram Ads,3
+982,1751,954,Electronics,Card,8,Not Returned,Instagram Ads,3.1
+983,1924,4330,Electronics,UPI,8,Not Returned,Google Ads,4.6
+984,1908,4740,Beauty,COD,7,Not Returned,Email,3.7
+985,1557,552,Electronics,Card,8,Not Returned,Google Ads,3.7
+986,1546,1102,Beauty,Card,6,Not Returned,Email,4.8
+987,1252,4088,Fashion,UPI,2,Not Returned,Google Ads,4.1
+988,1389,358,Beauty,UPI,2,Not Returned,Organic,4.7
+989,1593,2177,Beauty,COD,8,Returned,Instagram Ads,3.6
+990,1882,1156,Home,UPI,1,Returned,Instagram Ads,2.9
+991,1255,2271,Electronics,Card,6,Not Returned,Google Ads,4.8
+992,1708,603,Fashion,Card,6,Not Returned,Organic,3.6
+993,1814,4811,Beauty,UPI,4,Returned,Instagram Ads,3
+994,1920,2979,Fashion,UPI,3,Not Returned,Email,3.3
+995,1449,1587,Home,UPI,3,Returned,Google Ads,2.6
+996,1009,3653,Electronics,UPI,1,Not Returned,Instagram Ads,3.7
+997,1823,1155,Beauty,COD,3,Not Returned,Instagram Ads,4.6
+998,1797,1912,Electronics,UPI,4,Returned,Google Ads,4.8
+999,1241,4903,Home,COD,5,Returned,Google Ads,4.8
+1000,1250,1473,Home,Card,3,Not Returned,Email,2.8
